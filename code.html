@@ -1,0 +1,357 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="it"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Andriollo Automotive</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;600&amp;family=Syne:wght@600;700&amp;family=JetBrains+Mono:wght@500&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#181c20",
+                        "secondary-fixed": "#ffdad6",
+                        "on-tertiary-container": "#828485",
+                        "surface-variant": "#323539",
+                        "on-tertiary": "#2e3132",
+                        "surface-tint": "#c6c6c9",
+                        "inverse-primary": "#5d5e61",
+                        "error": "#ffb4ab",
+                        "surface-bright": "#36393e",
+                        "on-tertiary-fixed-variant": "#454748",
+                        "outline-variant": "#44474a",
+                        "on-secondary-container": "#ffdcd8",
+                        "on-surface": "#e0e2e8",
+                        "surface-dim": "#101417",
+                        "surface-container-lowest": "#0b0f12",
+                        "background": "#101417",
+                        "outline": "#8f9194",
+                        "on-secondary-fixed-variant": "#93000d",
+                        "on-error-container": "#ffdad6",
+                        "on-tertiary-fixed": "#191c1d",
+                        "on-secondary": "#690006",
+                        "on-primary-fixed-variant": "#454749",
+                        "surface-container-highest": "#323539",
+                        "on-primary-container": "#838486",
+                        "tertiary-container": "#191c1d",
+                        "primary-fixed-dim": "#c6c6c9",
+                        "secondary-container": "#ce0117",
+                        "tertiary-fixed": "#e1e3e4",
+                        "on-surface-variant": "#c5c6ca",
+                        "tertiary": "#c5c7c8",
+                        "inverse-surface": "#e0e2e8",
+                        "on-primary-fixed": "#1a1c1e",
+                        "primary": "#c6c6c9",
+                        "error-container": "#93000a",
+                        "primary-container": "#1a1c1e",
+                        "surface-container-high": "#272a2e",
+                        "secondary-fixed-dim": "#ffb4ab",
+                        "inverse-on-surface": "#2d3135",
+                        "on-secondary-fixed": "#410002",
+                        "on-error": "#690005",
+                        "primary-fixed": "#e2e2e5",
+                        "secondary": "#ffb4ab",
+                        "surface-container": "#1c2024",
+                        "on-background": "#e0e2e8",
+                        "on-primary": "#2f3133",
+                        "tertiary-fixed-dim": "#c5c7c8",
+                        "surface": "#101417"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "0.75rem"
+                    },
+                    "spacing": {
+                        "container-max": "1280px",
+                        "section-gap": "80px",
+                        "gutter": "24px",
+                        "margin-mobile": "16px",
+                        "base": "8px",
+                        "margin-desktop": "48px"
+                    },
+                    "fontFamily": {
+                        "body-lg": ["Hanken Grotesk"],
+                        "headline-lg": ["Syne"],
+                        "button-text": ["Hanken Grotesk"],
+                        "headline-xl": ["Syne"],
+                        "headline-xl-mobile": ["Syne"],
+                        "headline-md": ["Syne"],
+                        "body-md": ["Hanken Grotesk"],
+                        "label-caps": ["JetBrains Mono"]
+                    },
+                    "fontSize": {
+                        "body-lg": ["18px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "headline-lg": ["32px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "button-text": ["14px", { "lineHeight": "1.0", "letterSpacing": "0.05em", "fontWeight": "600" }],
+                        "headline-xl": ["48px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-xl-mobile": ["32px", { "lineHeight": "1.1", "letterSpacing": "-0.02em", "fontWeight": "700" }],
+                        "headline-md": ["24px", { "lineHeight": "1.2", "fontWeight": "600" }],
+                        "body-md": ["16px", { "lineHeight": "1.6", "fontWeight": "400" }],
+                        "label-caps": ["12px", { "lineHeight": "1.0", "letterSpacing": "0.1em", "fontWeight": "500" }]
+                    }
+                }
+            }
+        }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        .material-symbols-outlined[data-weight="fill"] {
+            font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background antialiased selection:bg-secondary-container selection:text-on-secondary-container flex flex-col min-h-screen">
+<!-- TopNavBar -->
+<header class="w-full h-20 border-b border-outline-variant/20 bg-surface-dim dark:bg-surface-dim flat no shadows flex justify-between items-center px-margin-desktop max-w-container-max mx-auto sticky top-0 z-50">
+<a class="font-headline-md text-headline-md tracking-tighter text-on-surface dark:text-on-surface hover:text-secondary transition-colors" href="#">
+            ANDRIOLLO
+        </a>
+<nav class="hidden md:flex gap-8 items-center h-full">
+<a class="text-secondary font-bold border-b-2 border-secondary pb-1 font-body-lg text-body-lg hover:bg-surface-bright/10 transition-all duration-300 h-full flex items-center mt-[2px]" href="#">Officina</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-lg text-body-lg hover:bg-surface-bright/10 transition-all duration-300 h-full flex items-center" href="#">Carrozzeria</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-lg text-body-lg hover:bg-surface-bright/10 transition-all duration-300 h-full flex items-center" href="#">Soccorso 24h</a>
+<a class="text-on-surface-variant hover:text-on-surface transition-colors font-body-lg text-body-lg hover:bg-surface-bright/10 transition-all duration-300 h-full flex items-center" href="#">Contatti</a>
+</nav>
+<button class="bg-secondary-container text-white font-button-text text-button-text px-6 py-3 rounded-DEFAULT hover:bg-error transition-colors active:scale-95 uppercase hidden md:block">
+            PRENOTA ORA
+        </button>
+<button class="md:hidden text-on-surface">
+<span class="material-symbols-outlined text-[32px]" data-icon="menu">menu</span>
+</button>
+</header>
+<main class="flex-grow">
+<!-- Hero Section -->
+<section class="relative w-full h-[870px] min-h-[600px] flex items-center">
+<div class="absolute inset-0 z-0">
+<img alt="Hero Workshop Background" class="w-full h-full object-cover opacity-30" data-alt="A pristine, state-of-the-art automotive workshop interior seen from a dramatic low angle. The expansive garage features immaculate epoxy floors reflecting overhead grid lighting. High-end diagnostic equipment stands next to a sleek, modern vehicle on a professional hydraulic lift. The lighting is crisp and technical, emphasizing the clean, organized, and expert atmosphere. The overall mood is serious, trustworthy, and technologically advanced, fitting a premium automotive facility." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdwT-iWDXWCZs4fFyIuPTnnL2bl66Zqc6fEeTthfq1xWXbrrsbCmc1mjM-EfekVBQrFAKYkt2W9CsK1IThgZKlw7Em8K5aLqmoFXkPtZfaSehPf9kqtYS9YoVf2H5fE9yeP8u-M1PvBTB23U0X_xp_6Rrnplvc9CuWw2-xbOYbX-psG0ch4mzAYFMF8jS296m5hLI2ljgY37FKgxKX3sRohGmLUKAoW7F2pb2_LR9JPTXuGJcrZnhj8uAFcyF2e8FsjxM374gBOBU"/>
+<div class="absolute inset-0 bg-gradient-to-r from-background via-background/80 to-transparent"></div>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="relative z-10 w-full max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-12 gap-gutter">
+<div class="md:col-span-8 lg:col-span-7 flex flex-col gap-6">
+<div class="flex items-center gap-3">
+<span class="w-12 h-px bg-secondary-container"></span>
+<span class="font-label-caps text-label-caps text-secondary uppercase tracking-widest">ECCELLENZA AUTOMOTIVE DAL 1993</span>
+</div>
+<h1 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface">
+                        Precisione <br/>
+<span class="text-secondary-container">Ingegneristica.</span> <br/>
+                        Affidabilità Totale.
+                    </h1>
+<p class="font-body-lg text-body-lg text-on-surface-variant max-w-lg">
+                        L'unico centro in provincia con doppia specializzazione: Meccanica Avanzata e Carrozzeria Certificata. Ripariamo l'oggi, garantiamo il domani.
+                    </p>
+<div class="flex flex-col sm:flex-row gap-4 mt-4">
+<button class="bg-secondary-container text-white font-button-text text-button-text px-8 py-4 rounded-DEFAULT hover:bg-error transition-colors uppercase">
+                            Richiedi Preventivo
+                        </button>
+<button class="border border-outline-variant/50 text-on-surface font-button-text text-button-text px-8 py-4 rounded-DEFAULT hover:bg-surface-variant transition-colors uppercase bg-surface/50 backdrop-blur-sm">
+                            Scopri i Servizi
+                        </button>
+</div>
+<div class="mt-8 flex items-center gap-6 pt-6 border-t border-outline-variant/20">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" data-icon="verified" data-weight="fill">verified</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">30+ ANNI DI STORIA</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-secondary-container" data-icon="handshake" data-weight="fill">handshake</span>
+<span class="font-label-caps text-label-caps text-on-surface-variant">PARTNER ASSICURATIVI</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- Divisions Bento Grid -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto">
+<div class="flex flex-col md:flex-row justify-between items-start md:items-end mb-12 gap-6">
+<div>
+<h2 class="font-headline-lg text-headline-lg text-on-surface mb-2">I Nostri Hub Operativi</h2>
+<p class="font-body-md text-body-md text-on-surface-variant">Strutture dedicate. Team specializzati. Standard senza compromessi.</p>
+</div>
+<button class="border border-outline-variant/50 text-on-surface font-button-text text-button-text px-6 py-3 rounded-DEFAULT hover:bg-surface-variant transition-colors uppercase">
+                    Vedi tutte le strutture
+                </button>
+</div>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-gutter">
+<!-- Hub 36 Meccanica -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-low border border-outline-variant/20 flex flex-col h-[500px]">
+<div class="h-1/2 w-full relative overflow-hidden">
+<img alt="Meccanica Workshop" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="Close up of a highly organized, professional mechanic's tool chest and diagnostic equipment in a clean, modern workshop. The metallic surfaces gleam under bright, surgical lighting. A mechanic's hands in dark gloves are precisely calibrating a high-tech engine diagnostic tool. The palette is dominated by cool industrial greys, charcoals, and sharp metallic highlights, projecting a sense of meticulous engineering and technical mastery." src="https://lh3.googleusercontent.com/aida-public/AB6AXuAKlomvGMemqaMdbQCq68bhsXIAZTTwFyNei-g67gSgB7n2TeiF9dziB0lRGE7yaji-1GFyz6QLgZR-V2iLQm_VkVU_t9_tNvcoRReylQSIQIuKOsG-8-UcVmrSW0H7c4bKlXv1BXpHNnWDWOFI8xrFkouTLXk_AondZFTroHuhZW_oanttF2FT5EmJOrFb5c2wNFON7TiFYftGTcB3vxrJWD9FdlsspboTcDX8WbGYz-tN7ZW1nUJZRhKnnvalq_9-idv7bzad9vU"/>
+<div class="absolute top-4 left-4 bg-background/80 backdrop-blur-md px-3 py-1.5 rounded-sm border border-outline-variant/30 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-caps text-label-caps text-on-surface">HUB 36</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col justify-between bg-surface-container-low">
+<div>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-md text-headline-md text-on-surface">Meccanica &amp; Diagnostica</h3>
+<span class="material-symbols-outlined text-outline" data-icon="build">build</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Riparazioni complesse, tagliandi in garanzia e diagnostica computerizzata avanzata per ogni tipologia di veicolo.
+                            </p>
+<ul class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Diagnosi Elettronica Avanzata
+                                </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Tagliandi Multimarca
+                                </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Manutenzione Cambi Automatici
+                                </li>
+</ul>
+</div>
+<a class="font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors uppercase inline-flex items-center gap-2 mt-6" href="#">
+                            Esplora Hub 36 <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+<!-- Hub 38 Carrozzeria -->
+<div class="group relative overflow-hidden rounded-lg bg-surface-container-highest border border-outline-variant/20 flex flex-col h-[500px]">
+<div class="h-1/2 w-full relative overflow-hidden">
+<img alt="Carrozzeria Paint Booth" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700" data-alt="A pristine, modern automotive paint booth interior with bright, shadowless LED strip lighting. The walls are a stark, clinical white. A sleek, freshly painted car panel sits on a specialized stand, reflecting the immaculate surroundings. An expert technician in full protective gear is examining the finish with a specialized inspection light. The atmosphere conveys absolute precision, cleanliness, and premium cosmetic restoration." src="https://lh3.googleusercontent.com/aida-public/AB6AXuCEwWYrkb_7f6Cx6F1uI75W0OdWJKLZjhBj9dJ5o-y_n2FnwBqK0O9KMumaDHXJ33uqGO_pQIzvj4AsSpSuy5mheJh-lws8MyuVeBqLFaBk9gXIXORc74RL3YxQpvg_afwnTNkOLirYXRHrKodV3-ihec_fQ0W1PLf7HMDOw8rzBTn5JZaWJhFjNju7zTcZQ4u6I1uJ6B3m8LCNAIcz3VVhzj9m-cTGGrm0V64qzy7xMI-BHN9y1RRQyRW6zBnTxHr4X2brui621Y8"/>
+<div class="absolute top-4 left-4 bg-background/80 backdrop-blur-md px-3 py-1.5 rounded-sm border border-outline-variant/30 flex items-center gap-2">
+<span class="w-2 h-2 rounded-full bg-secondary-container"></span>
+<span class="font-label-caps text-label-caps text-on-surface">HUB 38</span>
+</div>
+</div>
+<div class="p-8 flex-grow flex flex-col justify-between bg-surface-container-highest">
+<div>
+<div class="flex items-center justify-between mb-4">
+<h3 class="font-headline-md text-headline-md text-on-surface">Carrozzeria Avanzata</h3>
+<span class="material-symbols-outlined text-outline" data-icon="format_paint">format_paint</span>
+</div>
+<p class="font-body-md text-body-md text-on-surface-variant mb-6">
+                                Ripristino estetico e strutturale con vernici ecologiche all'acqua e tecnologie di asciugatura rapida. Gestione sinistri integrata.
+                            </p>
+<ul class="flex flex-col gap-3 font-body-md text-body-md text-on-surface-variant">
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Verniciatura a Forno
+                                </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Levabolli Senza Verniciatura (Tirabolli)
+                                </li>
+<li class="flex items-center gap-3">
+<span class="w-1.5 h-1.5 rounded-full bg-outline"></span>
+                                    Gestione Pratiche Assicurative
+                                </li>
+</ul>
+</div>
+<a class="font-button-text text-button-text text-secondary hover:text-secondary-fixed transition-colors uppercase inline-flex items-center gap-2 mt-6" href="#">
+                            Esplora Hub 38 <span class="material-symbols-outlined text-[18px]" data-icon="arrow_forward">arrow_forward</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+<!-- Technical Trust / Insurance Section (Lighter Panel) -->
+<section class="py-section-gap w-full bg-[#1e2125] border-y border-outline-variant/10 relative overflow-hidden">
+<!-- Decorative drafting lines -->
+<div class="absolute left-1/4 top-0 bottom-0 w-px bg-outline-variant/5"></div>
+<div class="absolute left-1/2 top-0 bottom-0 w-px bg-outline-variant/5"></div>
+<div class="absolute right-1/4 top-0 bottom-0 w-px bg-outline-variant/5"></div>
+<div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop relative z-10">
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-gutter items-center">
+<div class="lg:col-span-5 flex flex-col gap-6">
+<span class="font-label-caps text-label-caps text-outline uppercase tracking-widest">GARANZIA E SERENITÀ</span>
+<h2 class="font-headline-lg text-headline-lg text-on-surface">
+                            Il Tuo Sinistro, <br/>
+                            La Nostra Responsabilità.
+                        </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                            Siamo convenzionati con le principali compagnie assicurative. Gestiamo l'intero iter burocratico del tuo sinistro, dalla denuncia alla liquidazione diretta, garantendo zero anticipi e vettura sostitutiva gratuita.
+                        </p>
+<div class="mt-4 grid grid-cols-2 gap-4">
+<div class="bg-surface-container p-4 rounded-DEFAULT border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary-container mb-2 text-[28px]" data-icon="car_crash">car_crash</span>
+<div class="font-body-md text-body-md font-bold text-on-surface">Gestione Sinistri</div>
+<div class="font-label-caps text-label-caps text-outline mt-1">ITER COMPLETO</div>
+</div>
+<div class="bg-surface-container p-4 rounded-DEFAULT border border-outline-variant/10">
+<span class="material-symbols-outlined text-secondary-container mb-2 text-[28px]" data-icon="car_rental">car_rental</span>
+<div class="font-body-md text-body-md font-bold text-on-surface">Auto Sostitutiva</div>
+<div class="font-label-caps text-label-caps text-outline mt-1">PARCO VEICOLI NUOVO</div>
+</div>
+</div>
+</div>
+<div class="lg:col-span-6 lg:col-start-7 mt-12 lg:mt-0">
+<div class="bg-surface-container-highest p-8 rounded-lg border border-outline-variant/20 shadow-lg relative">
+<div class="absolute top-0 right-8 w-16 h-1 bg-secondary-container"></div>
+<h3 class="font-headline-md text-headline-md text-on-surface mb-6">Partner Assicurativi Principali</h3>
+<div class="grid grid-cols-2 sm:grid-cols-3 gap-6 opacity-60 grayscale hover:grayscale-0 transition-all duration-500">
+<!-- Placeholder logos using typography and layout -->
+<div class="h-12 flex items-center justify-center font-headline-md text-headline-md tracking-tighter text-on-surface border border-outline-variant/20 rounded">UNIPOL</div>
+<div class="h-12 flex items-center justify-center font-headline-md text-headline-md tracking-tighter text-on-surface border border-outline-variant/20 rounded">GENERALI</div>
+<div class="h-12 flex items-center justify-center font-headline-md text-headline-md tracking-tighter text-on-surface border border-outline-variant/20 rounded">ALLIANZ</div>
+<div class="h-12 flex items-center justify-center font-headline-md text-headline-md tracking-tighter text-on-surface border border-outline-variant/20 rounded">VITTORIA</div>
+<div class="h-12 flex items-center justify-center font-headline-md text-headline-md tracking-tighter text-on-surface border border-outline-variant/20 rounded">ZURICH</div>
+<div class="h-12 flex items-center justify-center font-label-caps text-label-caps text-on-surface border border-outline-variant/20 rounded">+ ALTRI 15 PARTNER</div>
+</div>
+<div class="mt-8 pt-6 border-t border-outline-variant/20 flex justify-between items-center">
+<span class="font-body-md text-body-md text-on-surface-variant">Hai un'altra assicurazione?</span>
+<a class="font-button-text text-button-text text-secondary hover:underline uppercase" href="#">Verifica Copertura</a>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+<!-- CTA Section -->
+<section class="py-section-gap px-margin-mobile md:px-margin-desktop w-full max-w-container-max mx-auto text-center">
+<div class="max-w-2xl mx-auto flex flex-col items-center gap-6">
+<span class="material-symbols-outlined text-[48px] text-secondary-container" data-icon="sos">sos</span>
+<h2 class="font-headline-xl-mobile text-headline-xl-mobile md:font-headline-xl md:text-headline-xl text-on-surface">
+                    Hai Bisogno di Assistenza Immediata?
+                </h2>
+<p class="font-body-lg text-body-lg text-on-surface-variant">
+                    Il nostro servizio di Soccorso Stradale è attivo 24 ore su 24, 7 giorni su 7 per garantirti supporto ovunque ti trovi.
+                </p>
+<div class="mt-6 flex flex-col sm:flex-row gap-4">
+<button class="bg-secondary-container text-white font-button-text text-button-text px-8 py-4 rounded-DEFAULT hover:bg-error transition-colors uppercase flex items-center gap-2 justify-center">
+<span class="material-symbols-outlined" data-icon="call">call</span>
+                        Chiama Ora
+                    </button>
+<button class="border border-outline-variant/50 text-on-surface font-button-text text-button-text px-8 py-4 rounded-DEFAULT hover:bg-surface-variant transition-colors uppercase flex items-center gap-2 justify-center">
+<span class="material-symbols-outlined" data-icon="calendar_month">calendar_month</span>
+                        Prenota Appuntamento
+                    </button>
+</div>
+</div>
+</section>
+</main>
+<!-- Footer -->
+<footer class="w-full mt-section-gap border-t border-outline-variant/20 bg-surface-container-lowest dark:bg-surface-container-lowest flat no shadows grid grid-cols-1 md:grid-cols-4 gap-gutter px-margin-desktop py-12 max-w-container-max mx-auto">
+<div class="col-span-1 md:col-span-4 mb-8">
+<div class="font-headline-md text-headline-md text-on-surface tracking-tighter">ANDRIOLLO</div>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-label-caps text-label-caps text-on-surface hover:text-secondary transition-colors" href="#">Privacy Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Cookie Policy</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Termini di Servizio</a>
+</div>
+<div class="flex flex-col gap-4">
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Orari di Apertura</a>
+<a class="font-label-caps text-label-caps text-on-surface-variant hover:text-secondary transition-colors" href="#">Emergency: 800 123 456</a>
+</div>
+<div class="col-span-1 md:col-span-4 mt-8 pt-8 border-t border-outline-variant/10">
+<p class="font-label-caps text-label-caps text-on-surface-variant">© 2024 Andriollo Automotive. P.IVA 0123456789. All Rights Reserved.</p>
+</div>
+</footer>
+</body></html>
